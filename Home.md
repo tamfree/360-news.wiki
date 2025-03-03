@@ -7,7 +7,7 @@ This is in support of an educational AI team project. The statements below are P
 Americans are consuming news from increasingly siloed sources. This project aims to surface differing perspectives on a given subject so that the reader is more broadly informed.
 
 ## Project goals
-Assuming that left, center, and right are the point of view designations, When given a specific article, the product will determine the point of view of the specified artifice and recommend and summarize 2 articles representing the other points of view.
+Assuming that left, center, and right are the point of view designations, When given a specific article, the product will determine the point of view of the specified article and recommend and summarize 2 articles representing the other points of view.
 The goal is to provide a more holistic view of what is being discussed on the subject.
 
 ## Non-goals
