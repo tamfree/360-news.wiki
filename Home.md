@@ -36,6 +36,7 @@ Provide UI. Summarize all articles. Have fixed sources of left, center an right 
 
 Output
 [Google News API](https://newsapi.org)
+
 [Ad Fontes Media Bias Chart](https://app.adfontesmedia.com/chart/interactive)
 - Solution output will be limited to news organizations with an average reliability score that is greater than 40, which indicated that a source if fairly reliable per [their methodology](https://adfontesmedia.com/methodology/?utm_source=WEBAPP).
 
@@ -43,7 +44,7 @@ Reuters
 [New York Times](https://developer.nytimes.com/docs/articlesearch-product/1/overview) 
 
 ## Pre-trained models
-TBC
+Open AI?
 
 ## Other ML Resources
 TBC
